@@ -8,12 +8,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void parity_count() {
     int evens = 0, odds = 0;
     for (int i = 1; i <= 20; ++i) {
@@ -39,10 +33,10 @@ extern "C" void eager_orbit();
 
 int main() {
     count_zeros();
-    half_value();
     parity_count();
     fibonacci_step();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
 }
