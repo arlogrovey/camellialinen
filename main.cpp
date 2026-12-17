@@ -93,6 +93,18 @@ void count_vowels() {
     (void)vowels;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -109,8 +121,11 @@ int main() {
     count_multiples();
     integer_power();
     count_vowels();
+    mod_cycle();
+    shift_left();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
