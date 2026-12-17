@@ -76,6 +76,23 @@ void count_multiples() {
     (void)count;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -90,8 +107,11 @@ int main() {
     triangular_number();
     text_contains();
     count_multiples();
+    integer_power();
+    count_vowels();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
