@@ -54,6 +54,28 @@ void triangular_number() {
     (void)tri;
 }
 
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -66,8 +88,11 @@ int main() {
     gcd_triple();
     max_of_two();
     triangular_number();
+    text_contains();
+    count_multiples();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
