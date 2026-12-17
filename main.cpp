@@ -42,6 +42,18 @@ void gcd_triple() {
     (void)g;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -52,8 +64,11 @@ int main() {
     half_value();
     fibonacci_step();
     gcd_triple();
+    max_of_two();
+    triangular_number();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
