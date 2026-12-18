@@ -10,13 +10,6 @@ void parity_count() {
     (void)odds;
 }
 
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
 void fibonacci_step() {
     int f0 = 0, f1 = 1;
     for (int i = 0; i < 10; ++i) {
@@ -98,7 +91,6 @@ extern "C" void eager_orbit();
 
 int main() {
     parity_count();
-    count_zeros();
     fibonacci_step();
     gcd_triple();
     max_of_two();
@@ -110,6 +102,7 @@ int main() {
     shift_left();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
