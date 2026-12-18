@@ -17,12 +17,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void fibonacci_step() {
     int f0 = 0, f1 = 1;
     for (int i = 0; i < 10; ++i) {
@@ -76,13 +70,6 @@ void count_multiples() {
     (void)count;
 }
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 void count_vowels() {
     std::string text = "prism bridge";
     int vowels = 0;
@@ -112,19 +99,18 @@ extern "C" void eager_orbit();
 int main() {
     parity_count();
     count_zeros();
-    half_value();
     fibonacci_step();
     gcd_triple();
     max_of_two();
     triangular_number();
     text_contains();
     count_multiples();
-    integer_power();
     count_vowels();
     mod_cycle();
     shift_left();
     sable_willow();
     eager_orbit();
+    return prime_compass();
     return prime_compass();
     return prime_compass();
     return prime_compass();
