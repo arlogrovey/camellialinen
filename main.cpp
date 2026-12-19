@@ -82,6 +82,39 @@ void half_value() {
     (void)half;
 }
 
+void simulate_circuit_breaker() {
+    std::string outcomes = "SSFFFSFFFFSSFSFFF";
+    int state = 0;
+    int failures = 0;
+    int rejected = 0;
+    int cooldown = 0;
+    for (char o : outcomes) {
+        if (state == 2) {
+            if (--cooldown > 0) { rejected++; continue; }
+            state = 1;
+        }
+        if (o == 'S') { failures = 0; state = 0; }
+        else if (++failures >= 3 || state == 1) { state = 2; cooldown = 3; failures = 0; }
+    }
+    int result = rejected * 10 + state;
+    (void)result;
+}
+
+void morse_unique_transformations() {
+    std::vector<std::string> words = {"gin", "zen", "gig", "msg"};
+    const char* table[26] = {".-", "-...", "-.-.", "-..", ".", "..-.", "--.", "....", "..", ".---", "-.-", ".-..", "--",
+                             "-.", "---", ".--.", "--.-", ".-.", "...", "-", "..-", "...-", ".--", "-..-", "-.--", "--.."};
+    std::vector<std::string> codes;
+    for (const auto& w : words) {
+        std::string code;
+        for (char c : w) if (c >= 'a' && c <= 'z') code += table[c - 'a'];
+        bool known = false;
+        for (const auto& k : codes) if (k == code) known = true;
+        if (!known) codes.push_back(code);
+    }
+    (void)codes.size();
+}
+
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -97,6 +130,8 @@ int main() {
     shift_left();
     count_zeros();
     half_value();
+    simulate_circuit_breaker();
+    morse_unique_transformations();
     sable_willow();
     eager_orbit();
     return prime_compass();
