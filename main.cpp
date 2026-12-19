@@ -63,23 +63,10 @@ void count_multiples() {
     (void)count;
 }
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
     (void)shifted;
-}
-
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
 }
 
 extern "C" int prime_compass();
@@ -94,9 +81,7 @@ int main() {
     triangular_number();
     text_contains();
     count_multiples();
-    mod_cycle();
     shift_left();
-    count_zeros();
     sable_willow();
     eager_orbit();
     return prime_compass();
