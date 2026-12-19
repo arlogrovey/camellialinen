@@ -82,12 +82,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 extern "C" int prime_compass();
 extern "C" void sable_willow();
 extern "C" void eager_orbit();
@@ -103,20 +97,7 @@ int main() {
     mod_cycle();
     shift_left();
     count_zeros();
-    half_value();
     sable_willow();
     eager_orbit();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
-    return prime_compass();
     return prime_compass();
 }
